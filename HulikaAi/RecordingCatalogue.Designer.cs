@@ -83,7 +83,6 @@
             // dgvRecordings
             // 
             this.dgvRecordings.AllowUserToAddRows = false;
-            this.dgvRecordings.AllowUserToDeleteRows = false;
             this.dgvRecordings.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvRecordings.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvRecordings.Location = new System.Drawing.Point(461, 134);
